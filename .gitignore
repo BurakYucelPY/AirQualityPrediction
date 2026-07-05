@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Sanal ortamlar
+.venv/
+venv/
+env/
+ENV/
+
+# Claude Code yerel ayarları
+.claude/
+
+# Üretilen sunum (python build_pptx.py ile yeniden oluşturulur)
+sunum.pptx
+
+# İşletim sistemi / editör
+Thumbs.db
+.DS_Store
+.vscode/

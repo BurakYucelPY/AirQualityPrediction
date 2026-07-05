@@ -1,0 +1,18 @@
+============================================================
+Calisma zamani : 2026-05-08 18:28:58
+Sinif sayisi   : 8
+Sinif etiketleri: ['Cok Iyi', 'Iyi', 'Orta-Dusuk', 'Orta-Yuksek', 'Hassas Saglik.', 'Saglikiz', 'Cok Saglikiz', 'Tehlikeli']
+------------------------------------------------------------
+  Random Forest    Accuracy=0.5037   Macro-F1=0.4904
+  KNN              Accuracy=0.4381   Macro-F1=0.4246
+  KAZANAN: Random Forest
+
+============================================================
+Calisma zamani : 2026-05-08 18:29:19
+Sinif sayisi   : 4
+Sinif etiketleri: ['Iyi', 'Orta', 'Kotu', 'Tehlikeli']
+------------------------------------------------------------
+  Random Forest    Accuracy=0.6932   Macro-F1=0.6713
+  KNN              Accuracy=0.6460   Macro-F1=0.6111
+  KAZANAN: Random Forest
+
